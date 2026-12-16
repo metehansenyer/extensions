@@ -1,1111 +1,2700 @@
-[
-  {
-    "name": "Tachiyomi: League of Legends",
-    "pkg": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
-    "apk": "tachiyomi-all.leagueoflegends-v1.4.2.apk",
-    "lang": "all",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 0,
-    "sources": [
-      {
-        "name": "League of Legends",
-        "lang": "en",
-        "id": "5421383187922044761",
-        "baseUrl": "https://universe.leagueoflegends.com/en_us/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "de",
-        "id": "380479987909263478",
-        "baseUrl": "https://universe.leagueoflegends.com/de_de/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "es",
-        "id": "2505034801993260082",
-        "baseUrl": "https://universe.leagueoflegends.com/es_es/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "fr",
-        "id": "8921189687191630727",
-        "baseUrl": "https://universe.leagueoflegends.com/fr_fr/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "it",
-        "id": "2993141237027207546",
-        "baseUrl": "https://universe.leagueoflegends.com/it_it/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "pl",
-        "id": "4102855915741272173",
-        "baseUrl": "https://universe.leagueoflegends.com/pl_pl/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "el",
-        "id": "3431750855616467337",
-        "baseUrl": "https://universe.leagueoflegends.com/el_gr/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "ro",
-        "id": "8175862906648984382",
-        "baseUrl": "https://universe.leagueoflegends.com/ro_ro/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "hu",
-        "id": "8553752347472368081",
-        "baseUrl": "https://universe.leagueoflegends.com/hu_hu/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "cs",
-        "id": "241129525014815798",
-        "baseUrl": "https://universe.leagueoflegends.com/cs_cz/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "es-419",
-        "id": "3236903197935016602",
-        "baseUrl": "https://universe.leagueoflegends.com/es_mx/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "pt-BR",
-        "id": "7646731134152168219",
-        "baseUrl": "https://universe.leagueoflegends.com/pt_br/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "ja",
-        "id": "1617144019668124895",
-        "baseUrl": "https://universe.leagueoflegends.com/ja_jp/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "ru",
-        "id": "6359895141227528344",
-        "baseUrl": "https://universe.leagueoflegends.com/ru_ru/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "tr",
-        "id": "4983763186502997670",
-        "baseUrl": "https://universe.leagueoflegends.com/tr_tr/comic/",
-        "versionId": 1
-      },
-      {
-        "name": "League of Legends",
-        "lang": "ko",
-        "id": "1822275077186160208",
-        "baseUrl": "https://universe.leagueoflegends.com/ko_kr/comic/",
-        "versionId": 1
-      }
-    ]
+{
+  "name": "Mitextensions",
+  "badgeLabel": "MIT",
+  "signingKey": "8aa55c3c76f664c436f60b2b5780d19a374e730de588830f430bbc4358a8616b",
+  "contact": {
+    "website": "https://github.com/metehansenyer/extensions-source"
   },
-  {
-    "name": "Tachiyomi: MangaDex",
-    "pkg": "eu.kanade.tachiyomi.extension.all.mangadex",
-    "apk": "tachiyomi-all.mangadex-v1.4.2.apk",
-    "lang": "all",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 1,
-    "sources": [
+  "extensionList": {
+    "extensions": [
       {
-        "name": "MangaDex",
-        "lang": "en",
-        "id": "2499283573021220255",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
+        "name": "Cubari",
+        "packageName": "eu.kanade.tachiyomi.extension.all.cubari",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.cubari-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/cubari/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.cubari-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6338219619148105941",
+            "name": "Cubari",
+            "language": "en",
+            "homeUrl": "https://cubari.moe"
+          },
+          {
+            "id": "1470847599087460255",
+            "name": "Cubari",
+            "language": "all",
+            "homeUrl": "https://cubari.moe"
+          },
+          {
+            "id": "2013845246758512290",
+            "name": "Cubari",
+            "language": "other",
+            "homeUrl": "https://cubari.moe"
+          }
+        ]
+      },
+      {
+        "name": "GlobalComix",
+        "packageName": "eu.kanade.tachiyomi.extension.all.globalcomix",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.globalcomix-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/globalcomix/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.globalcomix-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3356591153022230079",
+            "name": "GlobalComix",
+            "language": "sq",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1187989220698209376",
+            "name": "GlobalComix",
+            "language": "ar",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "6787452093863347937",
+            "name": "GlobalComix",
+            "language": "bg",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1751301957307147711",
+            "name": "GlobalComix",
+            "language": "bn",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "6857041228017945908",
+            "name": "GlobalComix",
+            "language": "pt-BR",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "7151191693036508367",
+            "name": "GlobalComix",
+            "language": "zh-Hans",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "4590681486679254754",
+            "name": "GlobalComix",
+            "language": "cs",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "8246492784517686839",
+            "name": "GlobalComix",
+            "language": "de",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "5048347663546425663",
+            "name": "GlobalComix",
+            "language": "da",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "5023036788669530148",
+            "name": "GlobalComix",
+            "language": "el",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1702911211040495914",
+            "name": "GlobalComix",
+            "language": "en",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "4898409906840499301",
+            "name": "GlobalComix",
+            "language": "es",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "3091586499988578585",
+            "name": "GlobalComix",
+            "language": "fa",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "8293773554510083311",
+            "name": "GlobalComix",
+            "language": "fi",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "7193534094270200605",
+            "name": "GlobalComix",
+            "language": "fil",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1331353277450289630",
+            "name": "GlobalComix",
+            "language": "fr",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "7833228326192857667",
+            "name": "GlobalComix",
+            "language": "hi",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1139058264127464070",
+            "name": "GlobalComix",
+            "language": "hu",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "5793414625714246782",
+            "name": "GlobalComix",
+            "language": "id",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "680772027911898954",
+            "name": "GlobalComix",
+            "language": "it",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "4966216283610323571",
+            "name": "GlobalComix",
+            "language": "he",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "5239712539549115551",
+            "name": "GlobalComix",
+            "language": "ja",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "7082086175158655309",
+            "name": "GlobalComix",
+            "language": "ko",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "4045163592638299384",
+            "name": "GlobalComix",
+            "language": "ms",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "8660336682320212854",
+            "name": "GlobalComix",
+            "language": "nl",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "9036722702118837888",
+            "name": "GlobalComix",
+            "language": "pl",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1914303745574265340",
+            "name": "GlobalComix",
+            "language": "pt",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "868801900692890109",
+            "name": "GlobalComix",
+            "language": "ro",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "8611257855285214680",
+            "name": "GlobalComix",
+            "language": "ru",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "3631246013481179045",
+            "name": "GlobalComix",
+            "language": "sv",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1644770244825001357",
+            "name": "GlobalComix",
+            "language": "sl",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "5543642209942020458",
+            "name": "GlobalComix",
+            "language": "ta",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "7868281684851943971",
+            "name": "GlobalComix",
+            "language": "th",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "2641311214423625823",
+            "name": "GlobalComix",
+            "language": "tr",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "1335726222164693622",
+            "name": "GlobalComix",
+            "language": "uk",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "2272106648760140404",
+            "name": "GlobalComix",
+            "language": "ur",
+            "homeUrl": "https://globalcomix.com"
+          },
+          {
+            "id": "6987743887369255757",
+            "name": "GlobalComix",
+            "language": "vi",
+            "homeUrl": "https://globalcomix.com"
+          }
+        ]
+      },
+      {
+        "name": "League of Legends",
+        "packageName": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.leagueoflegends-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/leagueoflegends/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.leagueoflegends-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5421383187922044761",
+            "name": "League of Legends",
+            "language": "en",
+            "homeUrl": "https://universe.leagueoflegends.com/en_us/comic/"
+          },
+          {
+            "id": "380479987909263478",
+            "name": "League of Legends",
+            "language": "de",
+            "homeUrl": "https://universe.leagueoflegends.com/de_de/comic/"
+          },
+          {
+            "id": "2505034801993260082",
+            "name": "League of Legends",
+            "language": "es",
+            "homeUrl": "https://universe.leagueoflegends.com/es_es/comic/"
+          },
+          {
+            "id": "8921189687191630727",
+            "name": "League of Legends",
+            "language": "fr",
+            "homeUrl": "https://universe.leagueoflegends.com/fr_fr/comic/"
+          },
+          {
+            "id": "2993141237027207546",
+            "name": "League of Legends",
+            "language": "it",
+            "homeUrl": "https://universe.leagueoflegends.com/it_it/comic/"
+          },
+          {
+            "id": "4102855915741272173",
+            "name": "League of Legends",
+            "language": "pl",
+            "homeUrl": "https://universe.leagueoflegends.com/pl_pl/comic/"
+          },
+          {
+            "id": "3431750855616467337",
+            "name": "League of Legends",
+            "language": "el",
+            "homeUrl": "https://universe.leagueoflegends.com/el_gr/comic/"
+          },
+          {
+            "id": "8175862906648984382",
+            "name": "League of Legends",
+            "language": "ro",
+            "homeUrl": "https://universe.leagueoflegends.com/ro_ro/comic/"
+          },
+          {
+            "id": "8553752347472368081",
+            "name": "League of Legends",
+            "language": "hu",
+            "homeUrl": "https://universe.leagueoflegends.com/hu_hu/comic/"
+          },
+          {
+            "id": "241129525014815798",
+            "name": "League of Legends",
+            "language": "cs",
+            "homeUrl": "https://universe.leagueoflegends.com/cs_cz/comic/"
+          },
+          {
+            "id": "3236903197935016602",
+            "name": "League of Legends",
+            "language": "es-419",
+            "homeUrl": "https://universe.leagueoflegends.com/es_mx/comic/"
+          },
+          {
+            "id": "7646731134152168219",
+            "name": "League of Legends",
+            "language": "pt-BR",
+            "homeUrl": "https://universe.leagueoflegends.com/pt_br/comic/"
+          },
+          {
+            "id": "1617144019668124895",
+            "name": "League of Legends",
+            "language": "ja",
+            "homeUrl": "https://universe.leagueoflegends.com/ja_jp/comic/"
+          },
+          {
+            "id": "6359895141227528344",
+            "name": "League of Legends",
+            "language": "ru",
+            "homeUrl": "https://universe.leagueoflegends.com/ru_ru/comic/"
+          },
+          {
+            "id": "4983763186502997670",
+            "name": "League of Legends",
+            "language": "tr",
+            "homeUrl": "https://universe.leagueoflegends.com/tr_tr/comic/"
+          },
+          {
+            "id": "1822275077186160208",
+            "name": "League of Legends",
+            "language": "ko",
+            "homeUrl": "https://universe.leagueoflegends.com/ko_kr/comic/"
+          }
+        ]
       },
       {
         "name": "MangaDex",
-        "lang": "af",
-        "id": "4638673959522768501",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
+        "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangadex-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangadex/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangadex-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6404943692147160087",
+            "name": "MangaDex",
+            "language": "all",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4638673959522768501",
+            "name": "MangaDex",
+            "language": "af",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "987803387023224960",
+            "name": "MangaDex",
+            "language": "sq",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3339599426223341161",
+            "name": "MangaDex",
+            "language": "ar",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "9127464796236242233",
+            "name": "MangaDex",
+            "language": "az",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1553736397938752611",
+            "name": "MangaDex",
+            "language": "eu",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3601180820582582605",
+            "name": "MangaDex",
+            "language": "be",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4150470519566206911",
+            "name": "MangaDex",
+            "language": "bn",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5463447640980279236",
+            "name": "MangaDex",
+            "language": "bg",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1347402746269051958",
+            "name": "MangaDex",
+            "language": "my",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5860541308324630662",
+            "name": "MangaDex",
+            "language": "ca",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5148895169070562838",
+            "name": "MangaDex",
+            "language": "zh-Hans",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1493666528525752601",
+            "name": "MangaDex",
+            "language": "zh-Hant",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2072928884077964642",
+            "name": "MangaDex",
+            "language": "cv",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8548374501079910130",
+            "name": "MangaDex",
+            "language": "hr",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3578612018159256808",
+            "name": "MangaDex",
+            "language": "cs",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "425785191804166217",
+            "name": "MangaDex",
+            "language": "da",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "6750440049024086587",
+            "name": "MangaDex",
+            "language": "nl",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2499283573021220255",
+            "name": "MangaDex",
+            "language": "en",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2819252027406613931",
+            "name": "MangaDex",
+            "language": "eo",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8773024089257004344",
+            "name": "MangaDex",
+            "language": "et",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8578871918181236609",
+            "name": "MangaDex",
+            "language": "fil",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8254121249433835847",
+            "name": "MangaDex",
+            "language": "fi",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4505830566611664829",
+            "name": "MangaDex",
+            "language": "fr",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8952567078513962586",
+            "name": "MangaDex",
+            "language": "ka",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5098537545549490547",
+            "name": "MangaDex",
+            "language": "de",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3260701926561129943",
+            "name": "MangaDex",
+            "language": "el",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1424273154577029558",
+            "name": "MangaDex",
+            "language": "he",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "6840513937945146538",
+            "name": "MangaDex",
+            "language": "hi",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4284949320785450865",
+            "name": "MangaDex",
+            "language": "hu",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3686775439235747344",
+            "name": "MangaDex",
+            "language": "ga",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3807502156582598786",
+            "name": "MangaDex",
+            "language": "id",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1952071260038453057",
+            "name": "MangaDex",
+            "language": "it",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1411768577036936240",
+            "name": "MangaDex",
+            "language": "ja",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1573550798452063564",
+            "name": "MangaDex",
+            "language": "jv",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8884149958776527952",
+            "name": "MangaDex",
+            "language": "kk",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3285208643537017688",
+            "name": "MangaDex",
+            "language": "ko",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "764587568075398530",
+            "name": "MangaDex",
+            "language": "la",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "737986167355114438",
+            "name": "MangaDex",
+            "language": "lt",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1471784905273036181",
+            "name": "MangaDex",
+            "language": "ms",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5967745367608513818",
+            "name": "MangaDex",
+            "language": "mn",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "954368055061084457",
+            "name": "MangaDex",
+            "language": "ne",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4872213291993424667",
+            "name": "MangaDex",
+            "language": "no",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3781216447842245147",
+            "name": "MangaDex",
+            "language": "fa",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "8033579885162383068",
+            "name": "MangaDex",
+            "language": "pl",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2655149515337070132",
+            "name": "MangaDex",
+            "language": "pt-BR",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5189216366882819742",
+            "name": "MangaDex",
+            "language": "pt",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4774459486579224459",
+            "name": "MangaDex",
+            "language": "ro",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2098905203823335614",
+            "name": "MangaDex",
+            "language": "ru",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3507378005483435886",
+            "name": "MangaDex",
+            "language": "sr",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2875503798326600410",
+            "name": "MangaDex",
+            "language": "sk",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4938773340256184018",
+            "name": "MangaDex",
+            "language": "es-419",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "6400665728063187402",
+            "name": "MangaDex",
+            "language": "es",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1145824452519314725",
+            "name": "MangaDex",
+            "language": "sv",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "4273071356706429527",
+            "name": "MangaDex",
+            "language": "ta",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "6886894829142702925",
+            "name": "MangaDex",
+            "language": "te",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "1713554459881080228",
+            "name": "MangaDex",
+            "language": "th",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "3846770256925560569",
+            "name": "MangaDex",
+            "language": "tr",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "5779037855201976894",
+            "name": "MangaDex",
+            "language": "uk",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "72800122520214493",
+            "name": "MangaDex",
+            "language": "ur",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "2838715564514827672",
+            "name": "MangaDex",
+            "language": "uz",
+            "homeUrl": "https://mangadex.org"
+          },
+          {
+            "id": "9194073792736219759",
+            "name": "MangaDex",
+            "language": "vi",
+            "homeUrl": "https://mangadex.org"
+          }
+        ]
       },
       {
-        "name": "MangaDex",
-        "lang": "sq",
-        "id": "987803387023224960",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
+        "name": "MangaFire",
+        "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangafire-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangafire-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6084907896154116083",
+            "name": "MangaFire",
+            "language": "en",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "8098539940032331958",
+            "name": "MangaFire",
+            "language": "es",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "3849324770075062403",
+            "name": "MangaFire",
+            "language": "es-419",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "6228021941803932286",
+            "name": "MangaFire",
+            "language": "fr",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "524110931382140732",
+            "name": "MangaFire",
+            "language": "ja",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "758400875161895515",
+            "name": "MangaFire",
+            "language": "pt",
+            "homeUrl": "https://mangafire.to"
+          },
+          {
+            "id": "7842137233968841729",
+            "name": "MangaFire",
+            "language": "pt-BR",
+            "homeUrl": "https://mangafire.to"
+          }
+        ]
       },
-      {
-        "name": "MangaDex",
-        "lang": "ar",
-        "id": "3339599426223341161",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "az",
-        "id": "9127464796236242233",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "eu",
-        "id": "1553736397938752611",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "be",
-        "id": "3601180820582582605",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "bn",
-        "id": "4150470519566206911",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "bg",
-        "id": "5463447640980279236",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "my",
-        "id": "1347402746269051958",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ca",
-        "id": "5860541308324630662",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "zh-Hans",
-        "id": "5148895169070562838",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "zh-Hant",
-        "id": "1493666528525752601",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "cv",
-        "id": "2072928884077964642",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "hr",
-        "id": "8548374501079910130",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "cs",
-        "id": "3578612018159256808",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "da",
-        "id": "425785191804166217",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "nl",
-        "id": "6750440049024086587",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "eo",
-        "id": "2819252027406613931",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "et",
-        "id": "8773024089257004344",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "fil",
-        "id": "8578871918181236609",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "fi",
-        "id": "8254121249433835847",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "fr",
-        "id": "4505830566611664829",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ka",
-        "id": "8952567078513962586",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "de",
-        "id": "5098537545549490547",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "el",
-        "id": "3260701926561129943",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "he",
-        "id": "1424273154577029558",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "hi",
-        "id": "6840513937945146538",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "hu",
-        "id": "4284949320785450865",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ga",
-        "id": "3686775439235747344",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "id",
-        "id": "3807502156582598786",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "it",
-        "id": "1952071260038453057",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "jv",
-        "id": "1573550798452063564",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ja",
-        "id": "1411768577036936240",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "kk",
-        "id": "8884149958776527952",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ko",
-        "id": "3285208643537017688",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "la",
-        "id": "764587568075398530",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "lt",
-        "id": "737986167355114438",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ms",
-        "id": "1471784905273036181",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "mn",
-        "id": "5967745367608513818",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ne",
-        "id": "954368055061084457",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "no",
-        "id": "4872213291993424667",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "fa",
-        "id": "3781216447842245147",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "pl",
-        "id": "8033579885162383068",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "pt-BR",
-        "id": "2655149515337070132",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "pt",
-        "id": "5189216366882819742",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ro",
-        "id": "4774459486579224459",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ru",
-        "id": "2098905203823335614",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "sr",
-        "id": "3507378005483435886",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "sk",
-        "id": "2875503798326600410",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "es-419",
-        "id": "4938773340256184018",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "es",
-        "id": "6400665728063187402",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "sv",
-        "id": "1145824452519314725",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ta",
-        "id": "4273071356706429527",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "te",
-        "id": "6886894829142702925",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "th",
-        "id": "1713554459881080228",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "tr",
-        "id": "3846770256925560569",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "uk",
-        "id": "5779037855201976894",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "ur",
-        "id": "72800122520214493",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "uz",
-        "id": "2838715564514827672",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      },
-      {
-        "name": "MangaDex",
-        "lang": "vi",
-        "id": "9194073792736219759",
-        "baseUrl": "https://mangadex.org",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: MANGA Plus by SHUEISHA",
-    "pkg": "eu.kanade.tachiyomi.extension.all.mangaplus",
-    "apk": "tachiyomi-all.mangaplus-v1.4.3.apk",
-    "lang": "all",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
       {
         "name": "MANGA Plus by SHUEISHA",
-        "lang": "en",
-        "id": "1998944621602463790",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
+        "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangaplus-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangaplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangaplus-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1998944621602463790",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "en",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "1286073245950890830",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "es",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "7642759409549978864",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "fr",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "932564577108614127",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "id",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "3444662672352788181",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "pt-BR",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "3520485566708512181",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "ru",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "6345211913721743017",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "th",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "4696259977267090434",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "vi",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          },
+          {
+            "id": "1893513843840146580",
+            "name": "MANGA Plus by SHUEISHA",
+            "language": "de",
+            "homeUrl": "https://mangaplus.shueisha.co.jp"
+          }
+        ]
       },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "es",
-        "id": "1286073245950890830",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "fr",
-        "id": "7642759409549978864",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "id",
-        "id": "932564577108614127",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "pt-BR",
-        "id": "3444662672352788181",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "ru",
-        "id": "3520485566708512181",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "th",
-        "id": "6345211913721743017",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "vi",
-        "id": "4696259977267090434",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      },
-      {
-        "name": "MANGA Plus by SHUEISHA",
-        "lang": "de",
-        "id": "1893513843840146580",
-        "baseUrl": "https://mangaplus.shueisha.co.jp",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: NovelCool",
-    "pkg": "eu.kanade.tachiyomi.extension.all.novelcool",
-    "apk": "tachiyomi-all.novelcool-v1.4.2.apk",
-    "lang": "all",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 1,
-    "sources": [
       {
         "name": "NovelCool",
-        "lang": "en",
-        "id": "7570101320206504111",
-        "baseUrl": "https://www.novelcool.com",
-        "versionId": 1
+        "packageName": "eu.kanade.tachiyomi.extension.all.novelcool",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.novelcool-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/novelcool/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.novelcool-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7570101320206504111",
+            "name": "NovelCool",
+            "language": "en",
+            "homeUrl": "https://www.novelcool.com"
+          },
+          {
+            "id": "438359803442833644",
+            "name": "NovelCool",
+            "language": "es",
+            "homeUrl": "https://es.novelcool.com"
+          },
+          {
+            "id": "4806085996472938237",
+            "name": "NovelCool",
+            "language": "de",
+            "homeUrl": "https://de.novelcool.com"
+          },
+          {
+            "id": "2000643041937250352",
+            "name": "NovelCool",
+            "language": "ru",
+            "homeUrl": "https://ru.novelcool.com"
+          },
+          {
+            "id": "1430309870605719983",
+            "name": "NovelCool",
+            "language": "it",
+            "homeUrl": "https://it.novelcool.com"
+          },
+          {
+            "id": "2431307934077353736",
+            "name": "NovelCool",
+            "language": "pt-BR",
+            "homeUrl": "https://br.novelcool.com"
+          },
+          {
+            "id": "1619259951234748770",
+            "name": "NovelCool",
+            "language": "fr",
+            "homeUrl": "https://fr.novelcool.com"
+          }
+        ]
       },
       {
-        "name": "NovelCool",
-        "lang": "es",
-        "id": "438359803442833644",
-        "baseUrl": "https://es.novelcool.com",
-        "versionId": 1
+        "name": "Webtoons.com",
+        "packageName": "eu.kanade.tachiyomi.extension.all.webtoons",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.webtoons-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/webtoons/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.webtoons-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2522335540328470744",
+            "name": "Webtoons.com",
+            "language": "en",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "8749627068478740298",
+            "name": "Webtoons.com",
+            "language": "id",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "3330861233813615504",
+            "name": "Webtoons.com",
+            "language": "th",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "8664735734660636295",
+            "name": "Webtoons.com",
+            "language": "es",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "8251758253314457060",
+            "name": "Webtoons.com",
+            "language": "fr",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "2959982438613576472",
+            "name": "Webtoons.com",
+            "language": "zh-Hant",
+            "homeUrl": "https://www.webtoons.com"
+          },
+          {
+            "id": "1486822823904297379",
+            "name": "Webtoons.com",
+            "language": "de",
+            "homeUrl": "https://www.webtoons.com"
+          }
+        ]
       },
       {
-        "name": "NovelCool",
-        "lang": "de",
-        "id": "4806085996472938237",
-        "baseUrl": "https://de.novelcool.com",
-        "versionId": 1
+        "name": "AllManga",
+        "packageName": "eu.kanade.tachiyomi.extension.en.allanime",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.allanime-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/allanime/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.allanime-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4709139914729853090",
+            "name": "AllManga",
+            "language": "en",
+            "homeUrl": "https://mkissa.to"
+          }
+        ]
       },
       {
-        "name": "NovelCool",
-        "lang": "ru",
-        "id": "2000643041937250352",
-        "baseUrl": "https://ru.novelcool.com",
-        "versionId": 1
+        "name": "Aqua Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.en.aquamanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.aquamanga-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/aquamanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.aquamanga-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "626267698662819838",
+            "name": "Aqua Manga",
+            "language": "en",
+            "homeUrl": "https://aquamanga.io"
+          }
+        ]
       },
-      {
-        "name": "NovelCool",
-        "lang": "it",
-        "id": "1430309870605719983",
-        "baseUrl": "https://it.novelcool.com",
-        "versionId": 1
-      },
-      {
-        "name": "NovelCool",
-        "lang": "pt-BR",
-        "id": "2431307934077353736",
-        "baseUrl": "https://br.novelcool.com",
-        "versionId": 1
-      },
-      {
-        "name": "NovelCool",
-        "lang": "fr",
-        "id": "1619259951234748770",
-        "baseUrl": "https://fr.novelcool.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Vortex Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.en.arvenscans",
-    "apk": "tachiyomi-en.arvenscans-v1.4.3.apk",
-    "lang": "en",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
       {
         "name": "Vortex Scans",
-        "lang": "en",
-        "id": "2559570015828016575",
-        "baseUrl": "https://vortexscans.org",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Asura Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.en.asurascans",
-    "apk": "tachiyomi-en.asurascans-v1.4.3.apk",
-    "lang": "en",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.en.arvenscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscans-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vortexscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscans-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2559570015828016575",
+            "name": "Vortex Scans",
+            "language": "en",
+            "homeUrl": "https://vortexscans.org"
+          }
+        ]
+      },
+      {
+        "name": "Arven Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.arvenscansnet",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscansnet-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/arvenscansnet/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscansnet-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "640484333556017983",
+            "name": "Arven Scans",
+            "language": "en",
+            "homeUrl": "https://arventoons.com"
+          }
+        ]
+      },
       {
         "name": "Asura Scans",
-        "lang": "en",
-        "id": "6247824327199706550",
-        "baseUrl": "https://asurascans.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Afrodit Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.afroditscans",
-    "apk": "tachiyomi-tr.afroditscans-v1.4.2.apk",
-    "lang": "tr",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.en.asurascans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.asurascans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/asurascans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.asurascans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6247824327199706550",
+            "name": "Asura Scans",
+            "language": "en",
+            "homeUrl": "https://asurascans.com"
+          }
+        ]
+      },
+      {
+        "name": "BatCave",
+        "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.batcave-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/batcave/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.batcave-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7422099479605463706",
+            "name": "BatCave",
+            "language": "en",
+            "homeUrl": "https://batcave.biz"
+          }
+        ]
+      },
+      {
+        "name": "Comix",
+        "packageName": "eu.kanade.tachiyomi.extension.en.comix",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.comix-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.comix-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7537715367149829912",
+            "name": "Comix",
+            "language": "en",
+            "homeUrl": "https://comix.li",
+            "mirrorUrls": [
+              "https://comix.li",
+              "https://comix.ws",
+              "https://comix.st"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DC Universe Infinite",
+        "packageName": "eu.kanade.tachiyomi.extension.en.dcuniverseinfinite",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.dcuniverseinfinite-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/dcuniverseinfinite/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.dcuniverseinfinite-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3029240658650136439",
+            "name": "DC Universe Infinite",
+            "language": "en",
+            "homeUrl": "https://www.dcuniverseinfinite.com"
+          }
+        ]
+      },
+      {
+        "name": "Digital Comic Museum",
+        "packageName": "eu.kanade.tachiyomi.extension.en.digitalcomicmuseum",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.digitalcomicmuseum-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/digitalcomicmuseum/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.digitalcomicmuseum-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1057298314437889941",
+            "name": "Digital Comic Museum",
+            "language": "en",
+            "homeUrl": "https://digitalcomicmuseum.com"
+          }
+        ]
+      },
+      {
+        "name": "Flame Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.en.flamecomics",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.flamecomics-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/flamecomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.flamecomics-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8531542650987673943",
+            "name": "Flame Comics",
+            "language": "en",
+            "homeUrl": "https://flamecomics.xyz"
+          }
+        ]
+      },
+      {
+        "name": "Hive Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.infernalvoidscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.infernalvoidscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/hivescans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.infernalvoidscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6311653253665366075",
+            "name": "Hive Scans",
+            "language": "en",
+            "homeUrl": "https://hivetoons.org"
+          }
+        ]
+      },
+      {
+        "name": "Kayn Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.kaynscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.kaynscans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/kaynscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.kaynscans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6622233282902198923",
+            "name": "Kayn Scans",
+            "language": "en",
+            "homeUrl": "https://kaynscans.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangabat",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangabat",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangabat-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangabat/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangabat-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4215511432986138970",
+            "name": "Mangabat",
+            "language": "en",
+            "homeUrl": "https://www.mangabats.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangakakalot",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalot",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangakakalot-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangakakalot/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangakakalot-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2528986671771677900",
+            "name": "Mangakakalot",
+            "language": "en",
+            "homeUrl": "https://www.mangagoku.com",
+            "mirrorUrls": [
+              "https://www.mangagoku.com",
+              "https://www.mangakakalove.com"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manganato",
+        "packageName": "eu.kanade.tachiyomi.extension.en.manganelo",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.manganelo-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/manganelo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.manganelo-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1024627298672457456",
+            "name": "Manganato",
+            "language": "en",
+            "homeUrl": "https://www.saiyanmanga.com",
+            "mirrorUrls": [
+              "https://www.saiyanmanga.com",
+              "https://www.nelomanga.net",
+              "https://www.manganato.gg",
+              "https://www.natomanga.com"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raven Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.ravenscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.ravenscans-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/ravenscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.ravenscans-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5160001879976399540",
+            "name": "Raven Scans",
+            "language": "en",
+            "homeUrl": "https://ravenscans.org"
+          }
+        ]
+      },
+      {
+        "name": "Read Attack on Titan Shingeki no Kyojin Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readattackontitanshingekinokyojinmanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readattackontitanshingekinokyojinmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8930801332831394412",
+            "name": "Read Attack on Titan Shingeki no Kyojin Manga",
+            "language": "en",
+            "homeUrl": "https://ww12.readsnk.com"
+          }
+        ]
+      },
+      {
+        "name": "Read Black Clover Manga Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readblackclovermangaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readblackclovermangaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/lib-multisrc/mangacatalog/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readblackclovermangaonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6485938153129890061",
+            "name": "Read Black Clover Manga Online",
+            "language": "en",
+            "homeUrl": "https://ww10.readblackclover.com"
+          }
+        ]
+      },
+      {
+        "name": "Read Horimiya Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readhorimiyaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readhorimiyaonline-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readhorimiyaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readhorimiyaonline-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "855674716623999161",
+            "name": "Read Horimiya Online",
+            "language": "en",
+            "homeUrl": "https://read-horimiya.online"
+          }
+        ]
+      },
+      {
+        "name": "Read Jujutsu Kaisen Manga Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readjujutsukaisenmangaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readjujutsukaisenmangaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "808850989053853006",
+            "name": "Read Jujutsu Kaisen Manga Online",
+            "language": "en",
+            "homeUrl": "https://ww6.readjujutsukaisen.com"
+          }
+        ]
+      },
+      {
+        "name": "Read Solo Leveling Manga Manhwa Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readsololevelingmangamanhwaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readsololevelingmangamanhwaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1374366734159205648",
+            "name": "Read Solo Leveling Manga Manhwa Online",
+            "language": "en",
+            "homeUrl": "https://ww4.readsololeveling.org"
+          }
+        ]
+      },
+      {
+        "name": "Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.readtokyoghoulretokyoghoulmangaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readtokyoghoulretokyoghoulmangaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6468833665354206027",
+            "name": "Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online",
+            "language": "en",
+            "homeUrl": "https://ww12.tokyoghoulre.com"
+          }
+        ]
+      },
+      {
+        "name": "Rolia Scan",
+        "packageName": "eu.kanade.tachiyomi.extension.en.roliascan",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.roliascan-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/roliascan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.roliascan-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3390167717659783669",
+            "name": "Rolia Scan",
+            "language": "en",
+            "homeUrl": "https://roliascan.com"
+          }
+        ]
+      },
+      {
+        "name": "Tapas",
+        "packageName": "eu.kanade.tachiyomi.extension.en.tapastic",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.tapastic-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/tapastic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.tapastic-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5554748812413853237",
+            "name": "Tapas",
+            "language": "en",
+            "homeUrl": "https://tapas.io"
+          }
+        ]
+      },
+      {
+        "name": "Read The Beginning After The End Manga Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.thebeginningaftertheendmangaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/thebeginningaftertheendmangaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1751128597475577885",
+            "name": "Read The Beginning After The End Manga Online",
+            "language": "en",
+            "homeUrl": "https://w22.thebeginningaftertheendmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Tower Of God Manga Online",
+        "packageName": "eu.kanade.tachiyomi.extension.en.towerofgodmangaonline",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.towerofgodmangaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/towerofgodmangaonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.towerofgodmangaonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7174981474350393136",
+            "name": "Tower Of God Manga Online",
+            "language": "en",
+            "homeUrl": "https://w85.thetowerofgod.com"
+          }
+        ]
+      },
+      {
+        "name": "VIZ",
+        "packageName": "eu.kanade.tachiyomi.extension.en.vizshonenjump",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.vizshonenjump-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vizshonenjump/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.vizshonenjump-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5065732785260259278",
+            "name": "VIZ Shonen Jump",
+            "language": "en",
+            "homeUrl": "https://www.viz.com"
+          },
+          {
+            "id": "7652472715104061281",
+            "name": "VIZ Manga",
+            "language": "en",
+            "homeUrl": "https://www.viz.com"
+          }
+        ]
+      },
+      {
+        "name": "Webnex",
+        "packageName": "eu.kanade.tachiyomi.extension.en.webnex",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.webnex-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/webnex/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.webnex-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "319678837350572744",
+            "name": "Webnex",
+            "language": "en",
+            "homeUrl": "https://webnex.cc"
+          }
+        ]
+      },
+      {
+        "name": "Weeb Central",
+        "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.weebcentral-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/weebcentral/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.weebcentral-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2131019126180322627",
+            "name": "Weeb Central",
+            "language": "en",
+            "homeUrl": "https://weebcentral.com"
+          }
+        ]
+      },
+      {
+        "name": "AeroToon",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.aerotoon",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aerotoon-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aerotoon/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aerotoon-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1538587979414015537",
+            "name": "AeroToon",
+            "language": "tr",
+            "homeUrl": "https://aerotoon.vercel.app"
+          }
+        ]
+      },
+      {
+        "name": "AesirScans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.aesirscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aesirscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aesirscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aesirscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4421049203208952015",
+            "name": "AesirScans",
+            "language": "tr",
+            "homeUrl": "https://www.aesirscans.site"
+          }
+        ]
+      },
       {
         "name": "Afrodit Scans",
-        "lang": "tr",
-        "id": "3683779036959581042",
-        "baseUrl": "https://afroditscans.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Asura Scans TR",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.asurascanstr",
-    "apk": "tachiyomi-tr.asurascanstr-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.afroditscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.afroditscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/afroditscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.afroditscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4839000923958753250",
+            "name": "Afrodit Scans",
+            "language": "tr",
+            "homeUrl": "https://afroditscans.com"
+          }
+        ]
+      },
       {
-        "name": "Asura Scans TR",
-        "lang": "tr",
-        "id": "174388226839740265",
-        "baseUrl": "https://asurascans.com.tr",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Elder Manga",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.eldermanga",
-    "apk": "tachiyomi-tr.eldermanga-v1.4.4.apk",
-    "lang": "tr",
-    "code": 4,
-    "version": "1.4.4",
-    "nsfw": 0,
-    "sources": [
+        "name": "Ailura Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.ailurascans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ailurascans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ailurascans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ailurascans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4640901502504370696",
+            "name": "Ailura Scans",
+            "language": "tr",
+            "homeUrl": "https://ailurascans.com"
+          }
+        ]
+      },
+      {
+        "name": "Amanga Planet",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.amangaplanet",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.amangaplanet-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/amangaplanet/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.amangaplanet-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5164979204020878495",
+            "name": "Amanga Planet",
+            "language": "tr",
+            "homeUrl": "https://www.amangaplanet.com.tr"
+          }
+        ]
+      },
+      {
+        "name": "Duck Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.duckscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.duckscans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/duckscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.duckscans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4089747984244989816",
+            "name": "Duck Scans",
+            "language": "tr",
+            "homeUrl": "https://duckscans.com"
+          }
+        ]
+      },
       {
         "name": "Elder Manga",
-        "lang": "tr",
-        "id": "6116237872032387919",
-        "baseUrl": "https://eldermanga.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Gölge Bahçesi",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.golgebahcesi",
-    "apk": "tachiyomi-tr.golgebahcesi-v1.4.3.apk",
-    "lang": "tr",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.eldermanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eldermanga-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eldermanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eldermanga-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5412929724953013469",
+            "name": "Elder Manga",
+            "language": "tr",
+            "homeUrl": "https://eldermanga.com"
+          }
+        ]
+      },
       {
-        "name": "Gölge Bahçesi",
-        "lang": "tr",
-        "id": "9140435144936721031",
-        "baseUrl": "https://golgebahcesi.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Hayalistic",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.hayalistic",
-    "apk": "tachiyomi-tr.hayalistic-v1.4.7.apk",
-    "lang": "tr",
-    "code": 7,
-    "version": "1.4.7",
-    "nsfw": 0,
-    "sources": [
+        "name": "Eski Mangalar",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.eskimangalar",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eskimangalar-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eskimangalar/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eskimangalar-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "455290087526139932",
+            "name": "Eski Mangalar",
+            "language": "tr",
+            "homeUrl": "https://eskimangalar.com"
+          }
+        ]
+      },
+      {
+        "name": "G\u00f6lge Bah\u00e7esi",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.golgebahcesi",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.golgebahcesi-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/golgebahcesi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.golgebahcesi-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7442439989890509521",
+            "name": "G\u00f6lge Bah\u00e7esi",
+            "language": "tr",
+            "homeUrl": "https://golgebahcesi.com"
+          }
+        ]
+      },
+      {
+        "name": "Hattori Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.hattoriscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hattoriscans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hattoriscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hattoriscans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6626267008161352237",
+            "name": "Hattori Scans",
+            "language": "tr",
+            "homeUrl": "https://hattoriscans.com"
+          }
+        ]
+      },
       {
         "name": "Hayalistic",
-        "lang": "tr",
-        "id": "546920749196078093",
-        "baseUrl": "https://hayalistic.blog",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Koreli Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.koreliscans",
-    "apk": "tachiyomi-tr.koreliscans-v1.4.5.apk",
-    "lang": "tr",
-    "code": 5,
-    "version": "1.4.5",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.hayalistic",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hayalistic-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hayalistic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hayalistic-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "546920749196078093",
+            "name": "Hayalistic",
+            "language": "tr",
+            "homeUrl": "https://hayalistic.online"
+          }
+        ]
+      },
+      {
+        "name": "KazeScans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.kazescans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.kazescans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/kazescans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.kazescans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8948534014820087218",
+            "name": "KazeScans",
+            "language": "tr",
+            "homeUrl": "https://www.kazescans.com"
+          }
+        ]
+      },
+      {
+        "name": "Koreli Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.korelimanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.korelimanga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/korelimanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.korelimanga-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1381583102051609700",
+            "name": "Koreli Manga",
+            "language": "tr",
+            "homeUrl": "https://korelimanga.com"
+          }
+        ]
+      },
       {
         "name": "Koreli Scans",
-        "lang": "tr",
-        "id": "1475942648540931708",
-        "baseUrl": "https://www.nabicix.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: MangaDenizi",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangadenizi",
-    "apk": "tachiyomi-tr.mangadenizi-v1.4.2.apk",
-    "lang": "tr",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.koreliscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.koreliscans-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/koreliscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.koreliscans-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1475942648540931708",
+            "name": "Koreli Scans",
+            "language": "tr",
+            "homeUrl": "https://www.nabicix.com"
+          }
+        ]
+      },
+      {
+        "name": "Limon Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.limonmanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.limonmanga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/limonmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.limonmanga-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7878720572813992644",
+            "name": "Limon Manga",
+            "language": "tr",
+            "homeUrl": "https://limonmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaciX",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangacix",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangacix-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangacix/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangacix-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3129679266035695979",
+            "name": "MangaciX",
+            "language": "tr",
+            "homeUrl": "https://mangacix.net"
+          }
+        ]
+      },
       {
         "name": "MangaDenizi",
-        "lang": "tr",
-        "id": "5186628758186958017",
-        "baseUrl": "https://www.mangadenizi.net",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: MangaGezgini",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangagezgini",
-    "apk": "tachiyomi-tr.mangagezgini-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangadenizi",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadenizi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadenizi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadenizi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5186628758186958017",
+            "name": "MangaDenizi",
+            "language": "tr",
+            "homeUrl": "https://mangadenizi.net"
+          }
+        ]
+      },
       {
-        "name": "MangaGezgini",
-        "lang": "tr",
-        "id": "6502558540101660304",
-        "baseUrl": "https://mangagezgini.online",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Manga Şehri",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangasehri",
-    "apk": "tachiyomi-tr.mangasehri-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 1,
-    "sources": [
+        "name": "Manga Diyar\u0131",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangadiyari",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadiyari-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadiyari/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadiyari-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1376929341843631623",
+            "name": "Manga Diyar\u0131",
+            "language": "tr",
+            "homeUrl": "https://mangadiyari.com"
+          }
+        ]
+      },
       {
-        "name": "Manga Şehri",
-        "lang": "tr",
-        "id": "765479493052253014",
-        "baseUrl": "https://manga-sehri.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Manga Şehri.net",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangasehrinet",
-    "apk": "tachiyomi-tr.mangasehrinet-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 1,
-    "sources": [
+        "name": "Manga Kulesi",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangakulesi",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakulesi-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakulesi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakulesi-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6081935924304798514",
+            "name": "Manga Kulesi",
+            "language": "tr",
+            "homeUrl": "https://mangakulesi.com"
+          }
+        ]
+      },
       {
-        "name": "Manga Şehri.net",
-        "lang": "tr",
-        "id": "2403498411345112019",
-        "baseUrl": "https://manga-sehri.net",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: MangaTilkisi",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangatilkisi",
-    "apk": "tachiyomi-tr.mangatilkisi-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "name": "Manga K\u00fct\u00fcphanem",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangakutuphanem",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakutuphanem-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakutuphanem/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakutuphanem-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8279464027891999680",
+            "name": "Manga K\u00fct\u00fcphanem",
+            "language": "tr",
+            "homeUrl": "https://mangakutuphanem.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaMAC",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangamac",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangamac-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangamac/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangamac-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1177805345796737831",
+            "name": "MangaMAC",
+            "language": "tr",
+            "homeUrl": "https://mangamac.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Portal\u0131",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangaportali",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaportali-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaportali/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaportali-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2022032978410218674",
+            "name": "Manga Portal\u0131",
+            "language": "tr",
+            "homeUrl": "https://www.mangaportali.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Ruhu",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangaruhu",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaruhu-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaruhu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaruhu-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8370882282338930409",
+            "name": "Manga Ruhu",
+            "language": "tr",
+            "homeUrl": "https://ruhmanga.net"
+          }
+        ]
+      },
+      {
+        "name": "Manga Bah\u00e7esi",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangaship",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaship-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaship/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaship-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7110025728969951060",
+            "name": "Manga Bah\u00e7esi",
+            "language": "tr",
+            "homeUrl": "https://mangabahcesi.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Tepesi",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangatepesi",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatepesi-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatepesi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatepesi-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4148262432517288785",
+            "name": "Manga Tepesi",
+            "language": "tr",
+            "homeUrl": "https://mangatepesi.com"
+          }
+        ]
+      },
       {
         "name": "MangaTilkisi",
-        "lang": "tr",
-        "id": "1820900722595855271",
-        "baseUrl": "https://www.tilkiscans.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Manga-TR",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangatr",
-    "apk": "tachiyomi-tr.mangatr-v1.4.2.apk",
-    "lang": "tr",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 1,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangatilkisi",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatilkisi-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatilkisi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatilkisi-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1820900722595855271",
+            "name": "MangaTilkisi",
+            "language": "tr",
+            "homeUrl": "https://www.tilkiscans.com"
+          }
+        ]
+      },
       {
         "name": "Manga-TR",
-        "lang": "tr",
-        "id": "4990678311970770946",
-        "baseUrl": "https://manga-tr.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: MangaWOW",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.mangawow",
-    "apk": "tachiyomi-tr.mangawow-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangatr",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatr-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatr/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatr-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4990678311970770946",
+            "name": "Manga-TR",
+            "language": "tr",
+            "homeUrl": "https://manga-tr.com"
+          }
+        ]
+      },
       {
         "name": "MangaWOW",
-        "lang": "tr",
-        "id": "2576579305327069452",
-        "baseUrl": "https://mangawow.org",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Merlin Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.merlinscans",
-    "apk": "tachiyomi-tr.merlinscans-v1.4.2.apk",
-    "lang": "tr",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangawow",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawow-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawow/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawow-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2576579305327069452",
+            "name": "MangaWOW",
+            "language": "tr",
+            "homeUrl": "https://mangawow.org"
+          }
+        ]
+      },
+      {
+        "name": "MangaWT",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.mangawt",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawt-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawt/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawt-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "9068262319581900273",
+            "name": "MangaWT",
+            "language": "tr",
+            "homeUrl": "https://mangawt.com"
+          }
+        ]
+      },
+      {
+        "name": "Merlin Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.merlinmanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinmanga-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinmanga-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "896733953724376427",
+            "name": "Merlin Manga",
+            "language": "tr",
+            "homeUrl": "https://merlinmanga.com"
+          }
+        ]
+      },
       {
         "name": "Merlin Scans",
-        "lang": "tr",
-        "id": "4883620005315879682",
-        "baseUrl": "https://merlintoon.com",
-        "versionId": 2
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Ragnar Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.ragnarscans",
-    "apk": "tachiyomi-tr.ragnarscans-v1.4.2.apk",
-    "lang": "tr",
-    "code": 2,
-    "version": "1.4.2",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.merlinscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4883620005315879682",
+            "name": "Merlin Scans",
+            "language": "tr",
+            "homeUrl": "https://merlintoon.net"
+          }
+        ]
+      },
+      {
+        "name": "Nemesis scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.nemesisscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.nemesisscans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/nemesisscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.nemesisscans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4325951682189741537",
+            "name": "Nemesisscans",
+            "language": "tr",
+            "homeUrl": "https://nemesisscans.com"
+          }
+        ]
+      },
+      {
+        "name": "OtakuAngel",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.otakuangel",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.otakuangel-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/otakuangel/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.otakuangel-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2964530292665029215",
+            "name": "OtakuAngel",
+            "language": "tr",
+            "homeUrl": "https://otakuangel.com"
+          }
+        ]
+      },
+      {
+        "name": "Paradox Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.paradoxscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.paradoxscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/paradoxscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.paradoxscans-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3730980240510982131",
+            "name": "Paradox Scans",
+            "language": "tr",
+            "homeUrl": "https://paradoxscans.com"
+          }
+        ]
+      },
+      {
+        "name": "Piescans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.piescans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.piescans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/piescans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.piescans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7253944895138761719",
+            "name": "Piescans",
+            "language": "tr",
+            "homeUrl": "https://piescans.com"
+          }
+        ]
+      },
       {
         "name": "Ragnar Scans",
-        "lang": "tr",
-        "id": "1571842183434448758",
-        "baseUrl": "https://ragnarscans.com",
-        "versionId": 2
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Rüya Manga",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.ruyamanga",
-    "apk": "tachiyomi-tr.ruyamanga-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.ragnarscans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ragnarscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ragnarscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ragnarscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1571842183434448758",
+            "name": "Ragnar Scans",
+            "language": "tr",
+            "homeUrl": "https://ragnarscans2.com"
+          }
+        ]
+      },
       {
-        "name": "Rüya Manga",
-        "lang": "tr",
-        "id": "5786550835901373927",
-        "baseUrl": "https://www.ruyamanga2.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Rüya Manga.net",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.ruyamanganet",
-    "apk": "tachiyomi-tr.ruyamanganet-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "name": "R\u00fcya Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.ruyamanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ruyamanga-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ruyamanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ruyamanga-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5786550835901373927",
+            "name": "R\u00fcya Manga",
+            "language": "tr",
+            "homeUrl": "https://www.ruyamanga2.com"
+          }
+        ]
+      },
       {
-        "name": "Rüya Manga.net",
-        "lang": "tr",
-        "id": "5507342509037890098",
-        "baseUrl": "https://ruyamanga.net",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Shijie Scans",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.shijiescans",
-    "apk": "tachiyomi-tr.shijiescans-v1.4.3.apk",
-    "lang": "tr",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
+        "name": "Sa\u00e7 G\u00fczellik",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.sacguzellik",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sacguzellik-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sacguzellik/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sacguzellik-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4941374504327278648",
+            "name": "Sa\u00e7 G\u00fczellik",
+            "language": "tr",
+            "homeUrl": "https://www.sacguzellik.com"
+          }
+        ]
+      },
+      {
+        "name": "Seitoon",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.seitoon",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.seitoon-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/seitoon/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.seitoon-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5545124468484671399",
+            "name": "Seitoon",
+            "language": "tr",
+            "homeUrl": "https://seitoon.com.tr"
+          }
+        ]
+      },
+      {
+        "name": "Shadow \u00c7eviri",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.shadowceviri",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shadowceviri-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shadowceviri/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shadowceviri-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3852979672050614736",
+            "name": "Shadow \u00c7eviri",
+            "language": "tr",
+            "homeUrl": "https://shadowceviri.blogspot.com"
+          }
+        ]
+      },
       {
         "name": "Shijie Scans",
-        "lang": "tr",
-        "id": "876756264275379458",
-        "baseUrl": "https://shijiescans.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Tenshi Manga",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.tenshimanga",
-    "apk": "tachiyomi-tr.tenshimanga-v1.4.3.apk",
-    "lang": "tr",
-    "code": 3,
-    "version": "1.4.3",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.shijiescans",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shijiescans-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shijiescans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shijiescans-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "876756264275379458",
+            "name": "Shijie Scans",
+            "language": "tr",
+            "homeUrl": "https://shijiescans.com"
+          }
+        ]
+      },
+      {
+        "name": "Slept Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.sleptmanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sleptmanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sleptmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sleptmanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2901533594719087473",
+            "name": "Slept Manga",
+            "language": "tr",
+            "homeUrl": "https://sleptmanga.com.tr"
+          }
+        ]
+      },
       {
         "name": "Tenshi Manga",
-        "lang": "tr",
-        "id": "2411958552582145537",
-        "baseUrl": "https://tenshimanga.com",
-        "versionId": 1
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Uzay Manga",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.uzaymanga",
-    "apk": "tachiyomi-tr.uzaymanga-v1.4.43.apk",
-    "lang": "tr",
-    "code": 43,
-    "version": "1.4.43",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.tenshimanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tenshimanga-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tenshimanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tenshimanga-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5906663076478194825",
+            "name": "Tenshi Manga",
+            "language": "tr",
+            "homeUrl": "https://tenshimanga.com"
+          }
+        ]
+      },
+      {
+        "name": "TonizuToon",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.tonizutoon",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tonizutoon-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tonizutoon/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tonizutoon-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5222101826721428426",
+            "name": "TonizuToon",
+            "language": "tr",
+            "homeUrl": "https://tonizu.top"
+          }
+        ]
+      },
+      {
+        "name": "Toontaku",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.toontaku",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.toontaku-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/toontaku/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.toontaku-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8871964332446395715",
+            "name": "Toontaku",
+            "language": "tr",
+            "homeUrl": "https://toontaku.com"
+          }
+        ]
+      },
+      {
+        "name": "T\u00fcrk\u00e7e Manga Oku",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.turkcemangaoku",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.turkcemangaoku-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/turkcemangaoku/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.turkcemangaoku-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1213201447439140959",
+            "name": "T\u00fcrk\u00e7e Manga Oku",
+            "language": "tr",
+            "homeUrl": "https://trmangaoku.com"
+          }
+        ]
+      },
+      {
+        "name": "\u00dccra \u00c7izgi Roman",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.ucracizgiroman",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ucracizgiroman-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ucracizgiroman/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ucracizgiroman-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2895434874576908511",
+            "name": "\u00dccra \u00c7izgi Roman",
+            "language": "tr",
+            "homeUrl": "https://www.ucracizgiroman.com"
+          }
+        ]
+      },
       {
         "name": "Uzay Manga",
-        "lang": "tr",
-        "id": "2393888465804377486",
-        "baseUrl": "https://uzaymanga.com",
-        "versionId": 2
-      }
-    ]
-  },
-  {
-    "name": "Tachiyomi: Webtoon Hatti",
-    "pkg": "eu.kanade.tachiyomi.extension.tr.webtoonhatti",
-    "apk": "tachiyomi-tr.webtoonhatti-v1.4.6.apk",
-    "lang": "tr",
-    "code": 6,
-    "version": "1.4.6",
-    "nsfw": 0,
-    "sources": [
+        "packageName": "eu.kanade.tachiyomi.extension.tr.uzaymanga",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.uzaymanga-v1.6.45.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/uzaymanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.uzaymanga-v1.6.45.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "9155782272853059412",
+            "name": "Uzay Manga",
+            "language": "tr",
+            "homeUrl": "https://uzaymanga.com"
+          }
+        ]
+      },
       {
         "name": "Webtoon Hatti",
-        "lang": "tr",
-        "id": "8902732421830627437",
-        "baseUrl": "https://webtoonhatti.club",
-        "versionId": 1
+        "packageName": "eu.kanade.tachiyomi.extension.tr.webtoonhatti",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonhatti-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonhatti/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonhatti-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8902732421830627437",
+            "name": "Webtoon Hatti",
+            "language": "tr",
+            "homeUrl": "https://webtoonhatti.club"
+          }
+        ]
+      },
+      {
+        "name": "WebtoonOku",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.webtoonoku",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonoku-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonoku/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonoku-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5965966687692704047",
+            "name": "WebtoonOku",
+            "language": "tr",
+            "homeUrl": "https://webtoonoku.org"
+          }
+        ]
       }
     ]
   }
-]
+}
