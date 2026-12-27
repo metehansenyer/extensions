@@ -11,13 +11,13 @@
         "name": "Cubari",
         "packageName": "eu.kanade.tachiyomi.extension.all.cubari",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.cubari-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/cubari/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.cubari-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.cubari-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/cubari/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.cubari-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -44,13 +44,13 @@
         "name": "GlobalComix",
         "packageName": "eu.kanade.tachiyomi.extension.all.globalcomix",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.globalcomix-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/globalcomix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.globalcomix-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.globalcomix-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/globalcomix/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.globalcomix-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -281,13 +281,13 @@
         "name": "League of Legends",
         "packageName": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.leagueoflegends-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/leagueoflegends/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.leagueoflegends-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.leagueoflegends-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/leagueoflegends/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.leagueoflegends-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -392,13 +392,13 @@
         "name": "MangaDex",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangadex-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangadex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangadex-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangadex-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangadex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangadex-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -779,13 +779,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangafire-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangafire-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangafire-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangafire/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangafire-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -836,13 +836,13 @@
         "name": "MANGA Plus by SHUEISHA",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangaplus-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangaplus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.mangaplus-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangaplus-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/mangaplus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.mangaplus-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -905,13 +905,13 @@
         "name": "NovelCool",
         "packageName": "eu.kanade.tachiyomi.extension.all.novelcool",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.novelcool-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/novelcool/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.novelcool-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.novelcool-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/novelcool/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.novelcool-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -962,13 +962,13 @@
         "name": "Webtoons.com",
         "packageName": "eu.kanade.tachiyomi.extension.all.webtoons",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.webtoons-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/webtoons/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-all.webtoons-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.webtoons-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/all/webtoons/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-all.webtoons-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1019,13 +1019,13 @@
         "name": "AllManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.allanime",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.allanime-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/allanime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.allanime-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.allanime-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/allanime/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.allanime-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1040,13 +1040,13 @@
         "name": "Aqua Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.aquamanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.aquamanga-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/aquamanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.aquamanga-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.aquamanga-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/aquamanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.aquamanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1061,13 +1061,13 @@
         "name": "Vortex Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.arvenscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscans-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vortexscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscans-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.arvenscans-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vortexscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.arvenscans-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1082,13 +1082,13 @@
         "name": "Arven Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.arvenscansnet",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscansnet-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/arvenscansnet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.arvenscansnet-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.arvenscansnet-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/arvenscansnet/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.arvenscansnet-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1103,13 +1103,13 @@
         "name": "Asura Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.asurascans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.asurascans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/asurascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.asurascans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.asurascans-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/asurascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.asurascans-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1124,13 +1124,13 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.batcave-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/batcave/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.batcave-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.batcave-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.batcave-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1145,13 +1145,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.comix-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.comix-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.comix-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/comix/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.comix-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1171,13 +1171,13 @@
         "name": "DC Universe Infinite",
         "packageName": "eu.kanade.tachiyomi.extension.en.dcuniverseinfinite",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.dcuniverseinfinite-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/dcuniverseinfinite/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.dcuniverseinfinite-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.dcuniverseinfinite-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/dcuniverseinfinite/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.dcuniverseinfinite-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1192,13 +1192,13 @@
         "name": "Digital Comic Museum",
         "packageName": "eu.kanade.tachiyomi.extension.en.digitalcomicmuseum",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.digitalcomicmuseum-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/digitalcomicmuseum/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.digitalcomicmuseum-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.digitalcomicmuseum-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/digitalcomicmuseum/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.digitalcomicmuseum-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1213,13 +1213,13 @@
         "name": "Flame Comics",
         "packageName": "eu.kanade.tachiyomi.extension.en.flamecomics",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.flamecomics-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/flamecomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.flamecomics-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.flamecomics-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/flamecomics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.flamecomics-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1234,13 +1234,13 @@
         "name": "Hive Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.infernalvoidscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.infernalvoidscans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/hivescans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.infernalvoidscans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.infernalvoidscans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/hivescans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.infernalvoidscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1255,13 +1255,13 @@
         "name": "Kayn Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaynscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.kaynscans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/kaynscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.kaynscans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.kaynscans-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/kaynscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.kaynscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1276,13 +1276,13 @@
         "name": "Mangabat",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangabat",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangabat-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangabat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangabat-v1.6.5.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.mangabat-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangabat/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.mangabat-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1297,13 +1297,13 @@
         "name": "Mangakakalot",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalot",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangakakalot-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangakakalot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.mangakakalot-v1.6.5.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.mangakakalot-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/mangakakalot/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.mangakakalot-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1322,13 +1322,13 @@
         "name": "Manganato",
         "packageName": "eu.kanade.tachiyomi.extension.en.manganelo",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.manganelo-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/manganelo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.manganelo-v1.6.5.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.manganelo-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/manganelo/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.manganelo-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1349,13 +1349,13 @@
         "name": "Raven Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.ravenscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.ravenscans-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/ravenscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.ravenscans-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.ravenscans-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/ravenscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.ravenscans-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1370,20 +1370,20 @@
         "name": "Read Attack on Titan Shingeki no Kyojin Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.readattackontitanshingekinokyojinmanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readattackontitanshingekinokyojinmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readattackontitanshingekinokyojinmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readattackontitanshingekinokyojinmanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8930801332831394412",
             "name": "Read Attack on Titan Shingeki no Kyojin Manga",
             "language": "en",
-            "homeUrl": "https://ww12.readsnk.com"
+            "homeUrl": "https://ww13.readsnk.com"
           }
         ]
       },
@@ -1391,20 +1391,20 @@
         "name": "Read Black Clover Manga Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.readblackclovermangaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readblackclovermangaonline-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/lib-multisrc/mangacatalog/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readblackclovermangaonline-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readblackclovermangaonline-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/lib-multisrc/mangacatalog/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readblackclovermangaonline-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6485938153129890061",
             "name": "Read Black Clover Manga Online",
             "language": "en",
-            "homeUrl": "https://ww10.readblackclover.com"
+            "homeUrl": "https://readblackclover.com"
           }
         ]
       },
@@ -1412,13 +1412,13 @@
         "name": "Read Horimiya Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.readhorimiyaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readhorimiyaonline-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readhorimiyaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readhorimiyaonline-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readhorimiyaonline-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readhorimiyaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readhorimiyaonline-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1433,20 +1433,20 @@
         "name": "Read Jujutsu Kaisen Manga Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.readjujutsukaisenmangaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readjujutsukaisenmangaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readjujutsukaisenmangaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readjujutsukaisenmangaonline-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "808850989053853006",
             "name": "Read Jujutsu Kaisen Manga Online",
             "language": "en",
-            "homeUrl": "https://ww6.readjujutsukaisen.com"
+            "homeUrl": "https://ww7.readjujutsukaisen.com"
           }
         ]
       },
@@ -1454,20 +1454,20 @@
         "name": "Read Solo Leveling Manga Manhwa Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.readsololevelingmangamanhwaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readsololevelingmangamanhwaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readsololevelingmangamanhwaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readsololevelingmangamanhwaonline-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "1374366734159205648",
             "name": "Read Solo Leveling Manga Manhwa Online",
             "language": "en",
-            "homeUrl": "https://ww4.readsololeveling.org"
+            "homeUrl": "https://ww5.readsololeveling.org"
           }
         ]
       },
@@ -1475,13 +1475,13 @@
         "name": "Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.readtokyoghoulretokyoghoulmangaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readtokyoghoulretokyoghoulmangaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/readtokyoghoulretokyoghoulmangaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.readtokyoghoulretokyoghoulmangaonline-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1496,14 +1496,14 @@
         "name": "Rolia Scan",
         "packageName": "eu.kanade.tachiyomi.extension.en.roliascan",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.roliascan-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/roliascan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.roliascan-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.roliascan-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/roliascan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.roliascan-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "3390167717659783669",
@@ -1517,13 +1517,13 @@
         "name": "Tapas",
         "packageName": "eu.kanade.tachiyomi.extension.en.tapastic",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.tapastic-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/tapastic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.tapastic-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.tapastic-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/tapastic/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.tapastic-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1538,13 +1538,13 @@
         "name": "Read The Beginning After The End Manga Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.thebeginningaftertheendmangaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/thebeginningaftertheendmangaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/thebeginningaftertheendmangaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.thebeginningaftertheendmangaonline-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1559,13 +1559,13 @@
         "name": "Tower Of God Manga Online",
         "packageName": "eu.kanade.tachiyomi.extension.en.towerofgodmangaonline",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.towerofgodmangaonline-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/towerofgodmangaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.towerofgodmangaonline-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.towerofgodmangaonline-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/towerofgodmangaonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.towerofgodmangaonline-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1580,13 +1580,13 @@
         "name": "VIZ",
         "packageName": "eu.kanade.tachiyomi.extension.en.vizshonenjump",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.vizshonenjump-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vizshonenjump/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.vizshonenjump-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.vizshonenjump-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/vizshonenjump/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.vizshonenjump-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1607,13 +1607,13 @@
         "name": "Webnex",
         "packageName": "eu.kanade.tachiyomi.extension.en.webnex",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.webnex-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/webnex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.webnex-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.webnex-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/webnex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.webnex-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1628,13 +1628,13 @@
         "name": "Weeb Central",
         "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.weebcentral-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/weebcentral/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-en.weebcentral-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.weebcentral-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/en/weebcentral/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-en.weebcentral-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1649,13 +1649,13 @@
         "name": "AeroToon",
         "packageName": "eu.kanade.tachiyomi.extension.tr.aerotoon",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aerotoon-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aerotoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aerotoon-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.aerotoon-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aerotoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.aerotoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1670,13 +1670,13 @@
         "name": "AesirScans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.aesirscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aesirscans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aesirscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.aesirscans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.aesirscans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/aesirscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.aesirscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1691,13 +1691,13 @@
         "name": "Afrodit Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.afroditscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.afroditscans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/afroditscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.afroditscans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.afroditscans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/afroditscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.afroditscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1712,13 +1712,13 @@
         "name": "Ailura Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.ailurascans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ailurascans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ailurascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ailurascans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ailurascans-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ailurascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ailurascans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1733,13 +1733,13 @@
         "name": "Amanga Planet",
         "packageName": "eu.kanade.tachiyomi.extension.tr.amangaplanet",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.amangaplanet-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/amangaplanet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.amangaplanet-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.amangaplanet-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/amangaplanet/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.amangaplanet-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1754,13 +1754,13 @@
         "name": "Duck Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.duckscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.duckscans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/duckscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.duckscans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.duckscans-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/duckscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.duckscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1775,13 +1775,13 @@
         "name": "Elder Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.eldermanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eldermanga-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eldermanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eldermanga-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.eldermanga-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eldermanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.eldermanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1796,13 +1796,13 @@
         "name": "Eski Mangalar",
         "packageName": "eu.kanade.tachiyomi.extension.tr.eskimangalar",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eskimangalar-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eskimangalar/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.eskimangalar-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.eskimangalar-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/eskimangalar/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.eskimangalar-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1817,13 +1817,13 @@
         "name": "G\u00f6lge Bah\u00e7esi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.golgebahcesi",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.golgebahcesi-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/golgebahcesi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.golgebahcesi-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.golgebahcesi-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/golgebahcesi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.golgebahcesi-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1838,13 +1838,13 @@
         "name": "Hattori Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.hattoriscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hattoriscans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hattoriscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hattoriscans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.hattoriscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hattoriscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.hattoriscans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1859,13 +1859,13 @@
         "name": "Hayalistic",
         "packageName": "eu.kanade.tachiyomi.extension.tr.hayalistic",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hayalistic-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hayalistic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.hayalistic-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.hayalistic-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/hayalistic/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.hayalistic-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1880,13 +1880,13 @@
         "name": "KazeScans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.kazescans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.kazescans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/kazescans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.kazescans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.kazescans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/kazescans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.kazescans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1901,13 +1901,13 @@
         "name": "Koreli Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.korelimanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.korelimanga-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/korelimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.korelimanga-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.korelimanga-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/korelimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.korelimanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1922,13 +1922,13 @@
         "name": "Koreli Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.koreliscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.koreliscans-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/koreliscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.koreliscans-v1.6.7.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.koreliscans-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/koreliscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.koreliscans-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1943,13 +1943,13 @@
         "name": "Limon Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.limonmanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.limonmanga-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/limonmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.limonmanga-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.limonmanga-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/limonmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.limonmanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1964,13 +1964,13 @@
         "name": "MangaciX",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangacix",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangacix-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangacix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangacix-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangacix-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangacix/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangacix-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1985,13 +1985,13 @@
         "name": "MangaDenizi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangadenizi",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadenizi-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadenizi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadenizi-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangadenizi-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadenizi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangadenizi-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2006,13 +2006,13 @@
         "name": "Manga Diyar\u0131",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangadiyari",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadiyari-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadiyari/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangadiyari-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangadiyari-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangadiyari/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangadiyari-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2027,13 +2027,13 @@
         "name": "Manga Kulesi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangakulesi",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakulesi-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakulesi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakulesi-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangakulesi-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakulesi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangakulesi-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2048,13 +2048,13 @@
         "name": "Manga K\u00fct\u00fcphanem",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangakutuphanem",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakutuphanem-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakutuphanem/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangakutuphanem-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangakutuphanem-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangakutuphanem/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangakutuphanem-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2069,13 +2069,13 @@
         "name": "MangaMAC",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangamac",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangamac-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangamac/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangamac-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangamac-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangamac/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangamac-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2090,13 +2090,13 @@
         "name": "Manga Portal\u0131",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangaportali",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaportali-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaportali/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaportali-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaportali-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaportali/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaportali-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2111,13 +2111,13 @@
         "name": "Manga Ruhu",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangaruhu",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaruhu-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaruhu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaruhu-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaruhu-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaruhu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaruhu-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2132,13 +2132,13 @@
         "name": "Manga Bah\u00e7esi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangaship",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaship-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaship/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangaship-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaship-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangaship/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangaship-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2153,13 +2153,13 @@
         "name": "Manga Tepesi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangatepesi",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatepesi-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatepesi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatepesi-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatepesi-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatepesi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatepesi-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2174,13 +2174,13 @@
         "name": "MangaTilkisi",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangatilkisi",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatilkisi-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatilkisi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatilkisi-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatilkisi-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatilkisi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatilkisi-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2195,13 +2195,13 @@
         "name": "Manga-TR",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangatr",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatr-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatr/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangatr-v1.6.3.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatr-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangatr/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangatr-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2216,13 +2216,13 @@
         "name": "MangaWOW",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangawow",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawow-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawow/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawow-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangawow-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawow/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangawow-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2237,13 +2237,13 @@
         "name": "MangaWT",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangawt",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawt-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawt/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.mangawt-v1.6.7.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangawt-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/mangawt/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.mangawt-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2258,13 +2258,13 @@
         "name": "Merlin Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.merlinmanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinmanga-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinmanga-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.merlinmanga-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.merlinmanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2279,13 +2279,13 @@
         "name": "Merlin Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.merlinscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinscans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.merlinscans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.merlinscans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/merlinscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.merlinscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2300,13 +2300,13 @@
         "name": "Nemesis scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.nemesisscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.nemesisscans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/nemesisscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.nemesisscans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.nemesisscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/nemesisscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.nemesisscans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2318,16 +2318,58 @@
         ]
       },
       {
-        "name": "OtakuAngel",
-        "packageName": "eu.kanade.tachiyomi.extension.tr.otakuangel",
+        "name": "OkuScans",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.okuscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.otakuangel-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/otakuangel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.otakuangel-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.okuscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/okuscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.okuscans-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4634923377716305165",
+            "name": "OkuScans",
+            "language": "tr",
+            "homeUrl": "https://okuscans.com"
+          }
+        ]
+      },
+      {
+        "name": "OkuToon",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.okutoon",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.okutoon-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/okutoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.okutoon-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
         "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6023377011056301844",
+            "name": "OkuToon",
+            "language": "tr",
+            "homeUrl": "https://okutoon.net"
+          }
+        ]
+      },
+      {
+        "name": "OtakuAngel",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.otakuangel",
+        "resources": {
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.otakuangel-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/otakuangel/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.otakuangel-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2342,13 +2384,13 @@
         "name": "Paradox Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.paradoxscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.paradoxscans-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/paradoxscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.paradoxscans-v1.6.2.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.paradoxscans-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/paradoxscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.paradoxscans-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2363,13 +2405,13 @@
         "name": "Piescans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.piescans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.piescans-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/piescans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.piescans-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.piescans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/piescans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.piescans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2384,13 +2426,13 @@
         "name": "Ragnar Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.ragnarscans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ragnarscans-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ragnarscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ragnarscans-v1.6.4.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ragnarscans-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ragnarscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ragnarscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2405,13 +2447,13 @@
         "name": "R\u00fcya Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.ruyamanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ruyamanga-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ruyamanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ruyamanga-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ruyamanga-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ruyamanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ruyamanga-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2426,13 +2468,13 @@
         "name": "Sa\u00e7 G\u00fczellik",
         "packageName": "eu.kanade.tachiyomi.extension.tr.sacguzellik",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sacguzellik-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sacguzellik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sacguzellik-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.sacguzellik-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sacguzellik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.sacguzellik-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2447,13 +2489,13 @@
         "name": "Seitoon",
         "packageName": "eu.kanade.tachiyomi.extension.tr.seitoon",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.seitoon-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/seitoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.seitoon-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.seitoon-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/seitoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.seitoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2468,13 +2510,13 @@
         "name": "Shadow \u00c7eviri",
         "packageName": "eu.kanade.tachiyomi.extension.tr.shadowceviri",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shadowceviri-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shadowceviri/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shadowceviri-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.shadowceviri-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shadowceviri/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.shadowceviri-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2489,13 +2531,13 @@
         "name": "Shijie Scans",
         "packageName": "eu.kanade.tachiyomi.extension.tr.shijiescans",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shijiescans-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shijiescans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.shijiescans-v1.6.5.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.shijiescans-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/shijiescans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.shijiescans-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2510,13 +2552,13 @@
         "name": "Slept Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.sleptmanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sleptmanga-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sleptmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.sleptmanga-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.sleptmanga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/sleptmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.sleptmanga-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2531,13 +2573,13 @@
         "name": "Tenshi Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.tenshimanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tenshimanga-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tenshimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tenshimanga-v1.6.5.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.tenshimanga-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tenshimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.tenshimanga-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2552,13 +2594,13 @@
         "name": "TonizuToon",
         "packageName": "eu.kanade.tachiyomi.extension.tr.tonizutoon",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tonizutoon-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tonizutoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.tonizutoon-v1.6.6.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.tonizutoon-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/tonizutoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.tonizutoon-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2573,13 +2615,13 @@
         "name": "Toontaku",
         "packageName": "eu.kanade.tachiyomi.extension.tr.toontaku",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.toontaku-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/toontaku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.toontaku-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.toontaku-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/toontaku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.toontaku-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2594,13 +2636,13 @@
         "name": "T\u00fcrk\u00e7e Manga Oku",
         "packageName": "eu.kanade.tachiyomi.extension.tr.turkcemangaoku",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.turkcemangaoku-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/turkcemangaoku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.turkcemangaoku-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.turkcemangaoku-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/turkcemangaoku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.turkcemangaoku-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2615,13 +2657,13 @@
         "name": "\u00dccra \u00c7izgi Roman",
         "packageName": "eu.kanade.tachiyomi.extension.tr.ucracizgiroman",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ucracizgiroman-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ucracizgiroman/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.ucracizgiroman-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ucracizgiroman-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/ucracizgiroman/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.ucracizgiroman-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2636,13 +2678,13 @@
         "name": "Uzay Manga",
         "packageName": "eu.kanade.tachiyomi.extension.tr.uzaymanga",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.uzaymanga-v1.6.45.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/uzaymanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.uzaymanga-v1.6.45.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.uzaymanga-v1.6.47.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/uzaymanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.uzaymanga-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2657,13 +2699,13 @@
         "name": "Webtoon Hatti",
         "packageName": "eu.kanade.tachiyomi.extension.tr.webtoonhatti",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonhatti-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonhatti/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonhatti-v1.6.8.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.webtoonhatti-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonhatti/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.webtoonhatti-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2678,13 +2720,13 @@
         "name": "WebtoonOku",
         "packageName": "eu.kanade.tachiyomi.extension.tr.webtoonoku",
         "resources": {
-          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonoku-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonoku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/6a13e48/tachiyomi-tr.webtoonoku-v1.6.1.jar"
+          "apkUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.webtoonoku-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/metehansenyer/extensions-source@main/src/tr/webtoonoku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/metehansenyer/extensions/releases/download/0f2b355/tachiyomi-tr.webtoonoku-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
